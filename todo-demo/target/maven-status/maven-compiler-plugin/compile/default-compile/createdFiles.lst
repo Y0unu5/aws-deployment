@@ -1,0 +1,5 @@
+com\cg\todo_demo\repo\TaskRepo.class
+com\cg\todo_demo\entity\Task.class
+com\cg\todo_demo\service\TaskService.class
+com\cg\todo_demo\TodoDemoApplication.class
+com\cg\todo_demo\controller\TaskController.class

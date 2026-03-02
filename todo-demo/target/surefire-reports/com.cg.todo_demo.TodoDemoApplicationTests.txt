@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.cg.todo_demo.TodoDemoApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 22.45 s -- in com.cg.todo_demo.TodoDemoApplicationTests
